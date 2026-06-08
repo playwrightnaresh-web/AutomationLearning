@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Automation Practice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  Automation Practice
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Practice</a>
+  <a href="#">Tutorials</a>
+  <a href="#">Contact</a>
+
+  <input id="searchBar" type="search" placeholder="Search this blog">
+</nav>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h3>Practice Sections</h3>
+    <ul>
+      <li><a href="#card-form">Automation Practice Form</a></li>
+      <li><a href="#card-alerts">Alerts</a></li>
+      <li><a href="#card-frames">Frames</a></li>
+      <li><a href="#card-windows">Windows</a></li>
+      <li><a href="#card-tables">Tables</a></li>
+      <li><a href="#card-dragdrop">Drag &amp; Drop</a></li>
+      <li><a href="#card-hover">Mouse Hover</a></li>
+      <li><a href="#card-upload">Upload &amp; Download</a></li>
+    </ul>
+
+    <h3>Blog Archive</h3>
+    <ul>
+      <li>2024 (1)</li>
+      <li>2023 (4)</li>
+      <li>2022 (3)</li>
+    </ul>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+
+    <!-- Blog Post Card -->
+    <article class="post-card">
+      <h2 class="post-title">Automation Practice</h2>
+      <div class="post-date">January 01, 2024</div>
+
+      <p class="post-desc">
+        This blog provides various automation practice exercises including forms, alerts,
+        frames, windows, tables, drag &amp; drop, and more. Use these examples to improve your
+        test automation skills.
+      </p>
+
+      <a class="read-more" href="#">Read more »</a>
+    </article>
+
+    <!-- PRACTICE CARDS (G1 continuous list, C1 soft modern) -->
+
+    <!-- Text Fields -->
+    <section class="card" id="card-textfields">
+      <h3 class="card-title">Text Fields</h3>
+      <div class="card-body">
+        <label>
+          First Name:
+          <input type="text" id="tf-first-name" placeholder="Enter first name">
+        </label>
+        <label>
+          Last Name:
+          <input type="text" id="tf-last-name" placeholder="Enter last name">
+        </label>
+        <label>
+          Email:
+          <input type="email" id="tf-email" placeholder="Enter email">
+        </label>
+      </div>
+    </section>
+
+    <!-- Buttons -->
+    <section class="card" id="card-buttons">
+      <h3 class="card-title">Buttons</h3>
+      <div class="card-body">
+        <button id="btn-simple">Simple Button</button>
+        <button id="btn-double">Double Click Me</button>
+        <button id="btn-right">Right Click Me</button>
+        <p id="btn-output" class="small-output"></p>
+      </div>
+    </section>
+
+    <!-- Radios -->
+    <section class="card" id="card-radios">
+      <h3 class="card-title">Radio Buttons</h3>
+      <div class="card-body">
+        <p>Choose your gender:</p>
+        <label><input type="radio" name="gender" value="Male"> Male</label>
+        <label><input type="radio" name="gender" value="Female"> Female</label>
+        <label><input type="radio" name="gender" value="Other"> Other</label>
+        <p id="radio-output" class="small-output"></p>
+      </div>
+    </section>
+
+    <!-- Checkboxes -->
+    <section class="card" id="card-checkboxes">
+      <h3 class="card-title">Checkboxes</h3>
+      <div class="card-body">
+        <p>Select your hobbies:</p>
+        <label><input type="checkbox" value="Reading" class="cb-hobby"> Reading</label>
+        <label><input type="checkbox" value="Traveling" class="cb-hobby"> Traveling</label>
+        <label><input type="checkbox" value="Sports" class="cb-hobby"> Sports</label>
+        <p id="checkbox-output" class="small-output"></p>
+      </div>
+    </section>
+
+    <!-- Dropdowns -->
+    <section class="card" id="card-dropdowns">
+      <h3 class="card-title">Dropdowns</h3>
+      <div class="card-body">
+        <label>
+          Country:
+          <select id="dd-country">
+            <option value="">Select country</option>
+            <option>Canada</option>
+            <option>United States</option>
+            <option>India</option>
+            <option>United Kingdom</option>
+          </select>
+        </label>
+        <p id="dropdown-output" class="small-output"></p>
+      </div>
+    </section>
+
+    <!-- Full Form -->
+    <section class="card" id="card-form">
+      <h3 class="card-title">Automation Practice Form</h3>
+      <div class="card-body">
+        <form id="practice-form">
+          <div class="form-row">
+            <label>First Name
+              <input type="text" name="firstName" required>
+            </label>
+            <label>Last Name
+              <input type="text" name="lastName" required>
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>Email
+              <input type="email" name="email" required>
+            </label>
+            <label>Phone
+              <input type="tel" name="phone">
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>Gender</label>
+            <div class="inline-group">
+              <label><input type="radio" name="formGender" value="Male"> Male</label>
+              <label><input type="radio" name="formGender" value="Female"> Female</label>
+              <label><input type="radio" name="formGender" value="Other"> Other</label>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label>Skills
+              <select name="skills">
+                <option>Manual Testing</option>
+                <option>Automation Testing</option>
+                <option>API Testing</option>
+                <option>Performance Testing</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>Address
+              <textarea name="address" rows="3"></textarea>
+            </label>
+          </div>
+
+          <button type="submit" id="form-submit">Submit</button>
+          <p id="form-output" class="small-output"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Alerts -->
+    <section class="card" id="card-alerts">
+      <h3 class="card-title">Alerts</h3>
+      <div class="card-body">
+        <button id="btn-alert">Simple Alert</button>
+        <button id="btn-confirm">Confirm Alert</button>
+        <button id="btn-prompt">Prompt Alert</button>
+        <p id="alert-output" class="small-output"></p>
+      </div>
+    </section>
+
+    <!-- Windows -->
+    <section class="card" id="card-windows">
+      <h3 class="card-title">Windows</h3>
+      <div class="card-body">
+        <button id="btn-new-tab">Open New Tab</button>
+        <button id="btn-new-window">Open New Window</button>
+        <p class="small-output">These buttons open new browser contexts for automation testing.</p>
+      </div>
+    </section>
+
+    <!-- Frames -->
+    <section class="card" id="card-frames">
+      <h3 class="card-title">Frames</h3>
+      <div class="card-body">
+        <iframe id="demo-iframe" src="https://example.com" title="Demo Iframe"></iframe>
+        <p class="small-output">Iframe loads external content for frame handling practice.</p>
+      </div>
+    </section>
+
+    <!-- Drag & Drop -->
+    <section class="card" id="card-dragdrop">
+      <h3 class="card-title">Drag &amp; Drop</h3>
+      <div class="card-body dragdrop-wrapper">
+        <div class="drag-container">
+          <div class="drag-item" draggable="true" data-id="1">Item 1</div>
+          <div class="drag-item" draggable="true" data-id="2">Item 2</div>
+          <div class="drag-item" draggable="true" data-id="3">Item 3</div>
+        </div>
+        <div class="drop-container" id="drop-zone">
+          Drop items here
+        </div>
+      </div>
+      <p id="dragdrop-output" class="small-output"></p>
+    </section>
+
+    <!-- Tables -->
+    <section class="card" id="card-tables">
+      <h3 class="card-title">Tables</h3>
+      <div class="card-body">
+        <input type="text" id="table-filter" placeholder="Filter by name">
+        <table id="demo-table">
+          <thead>
+            <tr>
+              <th data-sort="name">Name ▲▼</th>
+              <th data-sort="role">Role ▲▼</th>
+              <th data-sort="age">Age ▲▼</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Alice</td><td>Tester</td><td>28</td></tr>
+            <tr><td>Bob</td><td>Developer</td><td>32</td></tr>
+            <tr><td>Charlie</td><td>Manager</td><td>40</td></tr>
+            <tr><td>Diana</td><td>Tester</td><td>25</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Slider -->
+    <section class="card" id="card-slider">
+      <h3 class="card-title">Slider</h3>
+      <div class="card-body">
+        <input type="range" id="demo-slider" min="0" max="100" value="50">
+        <p>Value: <span id="slider-value">50</span></p>
+      </div>
+    </section>
+
+    <!-- Progress Bar -->
+    <section class="card" id="card-progress">
+      <h3 class="card-title">Progress Bar</h3>
+      <div class="card-body">
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill" style="width: 0%;"></div>
+        </div>
+        <button id="btn-start-progress">Start Progress</button>
+      </div>
+    </section>
+
+    <!-- Dynamic Elements -->
+    <section class="card" id="card-dynamic">
+      <h3 class="card-title">Dynamic Elements</h3>
+      <div class="card-body">
+        <button id="btn-add-element">Add Element</button>
+        <button id="btn-remove-element">Remove Element</button>
+        <div id="dynamic-container"></div>
+      </div>
+    </section>
+
+    <!-- Mouse Hover -->
+    <section class="card" id="card-hover">
+      <h3 class="card-title">Mouse Hover</h3>
+      <div class="card-body">
+        <div class="hover-box" id="hover-box">
+          Hover over me
+          <div class="hover-menu" id="hover-menu">
+            <a href="#">Option 1</a>
+            <a href="#">Option 2</a>
+            <a href="#">Option 3</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upload & Download -->
+    <section class="card" id="card-upload">
+      <h3 class="card-title">Upload &amp; Download</h3>
+      <div class="card-body">
+        <label>
+          Upload file:
+          <input type="file" id="file-upload">
+        </label>
+        <p id="upload-output" class="small-output"></p>
+        <a href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf" download>
+          Download sample file
+        </a>
+      </div>
+    </section>
+
+    <!-- Date Picker -->
+    <section class="card" id="card-datepicker">
+      <h3 class="card-title">Date Picker</h3>
+      <div class="card-body">
+        <input type="date" id="date-input">
+        <p id="date-output" class="small-output"></p>
+      </div>
+    </section>
+
+    <!-- Login -->
+    <section class="card" id="card-login">
+      <h3 class="card-title">Login Form</h3>
+      <div class="card-body">
+        <form id="login-form">
+          <label>Username
+            <input type="text" id="login-username" required>
+          </label>
+          <label>Password
+            <input type="password" id="login-password" required>
+          </label>
+          <button type="submit">Login</button>
+          <p id="login-output" class="small-output"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Search -->
+    <section class="card" id="card-search">
+      <h3 class="card-title">Search Box</h3>
+      <div class="card-body">
+        <input type="text" id="practice-search" placeholder="Search items">
+        <ul id="search-list">
+          <li>Automation</li>
+          <li>Manual Testing</li>
+          <li>API Testing</li>
+          <li>Performance</li>
+          <li>Security</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Tooltips -->
+    <section class="card" id="card-tooltips">
+      <h3 class="card-title">Tooltips</h3>
+      <div class="card-body">
+        <button class="tooltip-target" data-tooltip="This is a tooltip for Button A">Button A</button>
+        <button class="tooltip-target" data-tooltip="Another tooltip for Button B">Button B</button>
+        <div id="tooltip-box"></div>
+      </div>
+    </section>
+
+    <!-- Links -->
+    <section class="card" id="card-links">
+      <h3 class="card-title">Links</h3>
+      <div class="card-body">
+        <a href="https://www.google.com" target="_blank">Open Google</a><br>
+        <a href="https://www.bing.com" target="_blank">Open Bing</a><br>
+        <a href="#card-form">Jump to Form Section</a>
+      </div>
+    </section>
+
+    <!-- Images -->
+    <section class="card" id="card-images">
+      <h3 class="card-title">Images</h3>
+      <div class="card-body">
+        <img src="https://via.placeholder.com/150" alt="Sample 1" class="demo-image">
+        <img src="https://via.placeholder.com/120" alt="Sample 2" class="demo-image">
+      </div>
+    </section>
+
+    <!-- Iframes -->
+    <section class="card" id="card-iframes">
+      <h3 class="card-title">Iframes</h3>
+      <div class="card-body">
+        <iframe src="https://example.com" title="Iframe Example 2" class="small-iframe"></iframe>
+      </div>
+    </section>
+
+  </main>
+
+</div>
+
+<footer>
+  © 2024 Automation Practice — All rights reserved.
+</footer>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
